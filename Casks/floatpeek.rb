@@ -1,9 +1,8 @@
 cask "floatpeek" do
-  version "3.0.0"
-  sha256 "243602043c7b4fe488c25aefecbc4964138ff5e6766e81efc83150e680f1d5d7"
+  version "3.1.0"
+  sha256 "cbdea6d1bf3a9efb46ded5a348d43652902ddc0fee8e4aa39bf9739d37a98e90"
 
-  url "https://github.com/2zk/FloatPeek/releases/download/v#{version}/FloatPeek-#{version}.zip",
-      verified: "github.com/2zk/FloatPeek/"
+  url "https://github.com/2zk/FloatPeek/releases/download/v#{version}/FloatPeek-#{version}.zip"
   name "FloatPeek"
   desc "Image and PDF browser opened with a global keyboard shortcut"
   homepage "https://github.com/2zk/FloatPeek"
