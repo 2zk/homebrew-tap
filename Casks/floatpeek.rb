@@ -1,6 +1,6 @@
 cask "floatpeek" do
-  version "2.3.3"
-  sha256 "4271b9e32862b353452dc9480154dc92377501fb4153873ee69119d168eaa8f1"
+  version "3.0.0"
+  sha256 "243602043c7b4fe488c25aefecbc4964138ff5e6766e81efc83150e680f1d5d7"
 
   url "https://github.com/2zk/FloatPeek/releases/download/v#{version}/FloatPeek-#{version}.zip",
       verified: "github.com/2zk/FloatPeek/"
